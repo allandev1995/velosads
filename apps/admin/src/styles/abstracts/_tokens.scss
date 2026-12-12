@@ -1,0 +1,40 @@
+:root {
+  // Identidade da marca
+  --color-brand-navy: #0e1a2e;
+  --color-brand-blue: #2963e8;
+  --color-brand-teal: #0f9e91;
+  --color-brand-purple: #6b52c7;
+
+  // Estados
+  --color-status-success: #1f9963;
+  --color-status-warning: #ed9c29;
+
+  // Superfícies
+  --color-background: #f5f7fb;
+  --color-surface: #ffffff;
+  --color-border: #e0e5ed;
+
+  // Textos
+  --color-text-primary: #121a29;
+  --color-text-muted: #66768c;
+
+  // Espaçamentos
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  // Bordas
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-pill: 999px;
+
+  // Tipografia
+  --font-family-base: "Inter", system-ui, sans-serif;
+}
