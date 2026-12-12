@@ -7,3 +7,7 @@
 @use "./layout/topbar";
 @use "./pages/dashboard";
 @use "./layout/responsive";
+@use "./components/metric-card";
+@use "./components/performance-chart";
+@use "./components/recent-campaigns";
+@use "./components/devices-table";
