@@ -26,4 +26,40 @@
     font-weight: 700;
     letter-spacing: 1px;
   }
+
+  &__overview {
+    display: grid;
+    grid-template-columns:
+      minmax(0, 2fr)
+      minmax(280px, 1fr);
+
+    gap: 20px;
+    align-items: stretch;
+  }
+
+  @media (max-width: 1100px) {
+    .dashboard-page__overview {
+      grid-template-columns: 1fr;
+    }
+  }
+}
+
+.dashboard-page {
+  &__metrics {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (max-width: 1100px) {
+  .dashboard-page__metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard-page__metrics {
+    grid-template-columns: 1fr;
+  }
 }
