@@ -1,0 +1,29 @@
+.dashboard-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+
+  &__header {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    h1 {
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.8px;
+    }
+
+    > p:last-child {
+      color: var(--color-text-muted);
+      font-size: 13px;
+    }
+  }
+
+  &__eyebrow {
+    color: var(--color-brand-blue);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+}

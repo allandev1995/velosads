@@ -1,0 +1,56 @@
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  min-height: 82px;
+  padding: 16px var(--space-8);
+
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+
+  &__context {
+    span {
+      color: var(--color-text-muted);
+      font-size: 11px;
+    }
+
+    h2 {
+      margin-top: 5px;
+      font-size: 17px;
+      font-weight: 600;
+    }
+  }
+
+  &__profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    strong {
+      display: block;
+      font-size: 12px;
+    }
+
+    small {
+      display: block;
+      margin-top: 4px;
+      color: var(--color-text-muted);
+      font-size: 11px;
+    }
+  }
+
+  &__avatar {
+    display: grid;
+    width: 40px;
+    height: 40px;
+    place-items: center;
+
+    border-radius: 50%;
+    background-color: var(--color-soft-blue);
+    color: var(--color-brand-blue);
+
+    font-size: 13px;
+    font-weight: 700;
+  }
+}
