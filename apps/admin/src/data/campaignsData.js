@@ -1,0 +1,38 @@
+export const campaignsData = [
+  {
+    id: 1,
+    name: "Promoção de verão",
+    advertiser: "Loja Central",
+    period: "10/12/2026 - 31/12/2026",
+    devices: 3,
+    status: "active",
+    statusLabel: "Ativa",
+  },
+  {
+    id: 2,
+    name: "Barbearia Central",
+    advertiser: "Barbearia Central",
+    period: "15/12/2026 - 20/12/2026",
+    devices: 2,
+    status: "scheduled",
+    statusLabel: "Agendada",
+  },
+  {
+    id: 3,
+    name: "Mercado do Bairro",
+    advertiser: "Mercado do Bairro",
+    period: "01/12/2026 - 31/12/2026",
+    devices: 5,
+    status: "active",
+    statusLabel: "Ativa",
+  },
+  {
+    id: 4,
+    name: "Studio Carol Santos",
+    advertiser: "Studio Carol Santos",
+    period: "01/12/2026 - 10/12/2026",
+    devices: 1,
+    status: "finished",
+    statusLabel: "Encerrada",
+  },
+];
