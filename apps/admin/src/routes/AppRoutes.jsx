@@ -1,13 +1,20 @@
 import { Navigate, Route, Routes } from "react-router";
 
 import AdminLayout from "../layouts/AdminLayout.jsx";
+
 import DashboardPage from "../pages/DashboardPage.jsx";
+import CampaignsPage from "../pages/CampaignsPage.jsx";
+import CampaignFormPage from "../pages/CampaignFormPage.jsx";
 
 function AppRoutes() {
   return (
     <Routes>
       <Route element={<AdminLayout />}>
-        <Route path="/" element={<DashboardPage />} />
+        <Route index element={<DashboardPage />} />
+
+        <Route path="campanhas" element={<CampaignsPage />} />
+
+        <Route path="campanhas/nova" element={<CampaignFormPage />} />
       </Route>
 
       <Route path="*" element={<Navigate to="/" replace />} />

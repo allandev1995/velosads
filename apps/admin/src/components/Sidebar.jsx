@@ -12,7 +12,7 @@ import {
 
 const navigationItems = [
   { label: "Visão geral", icon: LayoutDashboard, path: "/" },
-  { label: "Campanhas", icon: Megaphone },
+  { label: "Campanhas", icon: Megaphone, path: "/campanhas" },
   { label: "Anunciantes", icon: Users },
   { label: "Biblioteca de mídia", icon: ImageIcon },
   { label: "Dispositivos", icon: Monitor },

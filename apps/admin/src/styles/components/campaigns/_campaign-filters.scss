@@ -1,0 +1,99 @@
+.campaign-filters {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+
+  margin: 24px 0;
+
+  &__search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    width: 100%;
+    max-width: 380px;
+    min-height: 44px;
+    padding: 0 14px;
+
+    color: var(--color-text-muted);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+
+    &:focus-within {
+      border-color: var(--color-brand-blue);
+    }
+
+    input {
+      width: 100%;
+      min-width: 0;
+      border: none;
+      outline: none;
+      background: transparent;
+      color: var(--color-text-primary);
+      font-size: 12px;
+
+      &::placeholder {
+        color: var(--color-text-muted);
+      }
+    }
+  }
+
+  &__options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  &__button {
+    padding: 9px 14px;
+
+    color: var(--color-text-muted);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-pill);
+
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+
+    &:hover {
+      border-color: var(--color-brand-blue);
+      color: var(--color-brand-blue);
+    }
+
+    &--active {
+      color: #ffffff;
+      background: var(--color-brand-blue);
+      border-color: var(--color-brand-blue);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--color-brand-blue);
+      outline-offset: 3px;
+    }
+  }
+}
+
+@media (max-width: 640px) {
+  .campaign-filters {
+    align-items: stretch;
+
+    &__search {
+      max-width: none;
+    }
+
+    &__options {
+      overflow-x: auto;
+      flex-wrap: nowrap;
+      padding-bottom: 4px;
+    }
+
+    &__button {
+      flex-shrink: 0;
+    }
+  }
+}
