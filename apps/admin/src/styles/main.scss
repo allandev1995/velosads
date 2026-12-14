@@ -15,3 +15,6 @@
 @use "./pages/campaigns";
 @use "./components/campaigns/campaign-filters";
 @use "./components/campaigns/campaign-form";
+@use "./components/media/media-upload";
+@use "./components/media/media-grid";
+@use "./pages/media-library";
