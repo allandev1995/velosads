@@ -1,12 +1,14 @@
 import { Link } from "react-router";
 import { ArrowLeft } from "lucide-react";
 
+import CampaignForm from "../components/campaigns/CampaignForm.jsx";
+
 function CampaignFormPage() {
   return (
     <main className="campaign-form-page">
       <header className="campaign-form-page__header">
         <Link to="/campanhas" className="campaign-form-page__back">
-          <ArrowLeft size={18} />
+          <ArrowLeft size={18} aria-hidden="true" />
           Voltar para campanhas
         </Link>
 
@@ -19,17 +21,7 @@ function CampaignFormPage() {
         </p>
       </header>
 
-      <section
-        className="campaign-form-page__content"
-        aria-label="Cadastro de campanha"
-      >
-        <h2>Informações da campanha</h2>
-
-        <p>
-          Nesta etapa vamos desenvolver os campos de cadastro, programação e
-          mídia.
-        </p>
-      </section>
+      <CampaignForm />
     </main>
   );
 }
